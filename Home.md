@@ -46,6 +46,10 @@ My initial wireframe illustrates five main screens:
 
 <img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/fce4ed0b-31a8-415c-b705-9d2cbb905957" />
 
+### Current Wireframe
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/1e292d33-fffb-4d06-bfc8-cda1b1d7280e" />
+
 
 This is an early design concept and may change as I continue developing the application.
 
@@ -115,9 +119,6 @@ For the academic version, I would like to focus primarily on buying, selling and
 
 Interactive prototype development and final submission preparation.
 
-Wireframe 
-
-<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/1e292d33-fffb-4d06-bfc8-cda1b1d7280e" />
 
 
 ### Future Improvements
