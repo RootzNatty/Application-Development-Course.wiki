@@ -53,8 +53,57 @@ This is an early design concept and may change as I continue developing the appl
 
 I plan to explore Android Studio for application development, GitHub for version control and documentation, and cloud services for storing listings and user information.
 
-## Project Progress
+## Development Update – December 8, 2026
 
-**Current Stage:** Planning and wireframe design.
+### From Concept to Prototype
 
-This Wiki will document the application's development, including design changes, challenges, and improvements throughout my App Development course at Saint Leo University.
+Since creating my initial wireframe, YaadLynk has progressed from a proposed application to an interactive mobile-first prototype. Throughout this course, I have explored several concepts that influenced the development of the application, including interface design, user interaction, messaging, networking, location-based services and data storage.
+
+My original goal remains the same. I want to create a platform that makes it easier for people in Jamaica to buy, sell and communicate with one another without having to search through multiple websites or social media platforms.
+
+### Platform and Development Tools
+
+Although I originally planned to use Android Studio, I decided to explore Google AI Studio as a development tool. The current prototype uses React, TypeScript and Tailwind CSS. GitHub will continue to serve as my repository for source code and project documentation.
+
+The application currently operates as a mobile-first web prototype. Android packaging remains part of the final submission preparation.
+
+### Changes to the Original Design
+
+One of my biggest considerations throughout development has been usability. I want the application to have its own identity without making it difficult for users to navigate.
+
+The updated design focuses on recognizable icons, readable text, consistent navigation and a Jamaican-inspired color scheme. I want YaadLynk to be simple to use without looking overly simplistic.
+
+### Core Application Features
+
+The primary features of YaadLynk are:
+
+- Browsing local advertisements.
+- Searching and filtering advertisements.
+- Creating and managing listings.
+- Uploading product photographs.
+- Saving advertisements.
+- Communicating through a messaging interface.
+- Managing a user profile.
+- Exploring location-based services.
+
+The current prototype uses demonstration data and local storage. The messaging interface demonstrates how users would communicate, but a shared backend is still needed for actual communication between devices.
+
+### Simplifying the Application
+
+During development, I explored several additional features, including vendor storefronts, appointment scheduling, community events and premium memberships. However, I realized that adding too many features could take away from the original purpose of the application.
+
+For the academic version, I would like to focus primarily on buying, selling and communication. I do not want YaadLynk to become a payment intermediary. Buyers and sellers should have the freedom to decide how they conduct their transactions.
+
+### Current Development Stage
+
+Interactive prototype development and final submission preparation.
+
+### Future Improvements
+
+Future versions may include secure user verification, cloud-based messaging, improved vendor profiles, offline advertisement creation and additional location-based services.
+
+### Reflection
+
+One of the biggest lessons I have learned throughout this course is that application development is about much more than programming. Understanding the intended users and how they will interact with the application is just as important.
+
+There are many features I would eventually like to incorporate into YaadLynk, but I have also learned the importance of establishing a solid foundation before attempting to do too much. My goal is to develop something that is practical, accessible and beneficial to the Jamaican community.
