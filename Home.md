@@ -44,7 +44,7 @@ My initial wireframe illustrates five main screens:
 
 ### Initial Wireframe
 
-<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/fce4ed0b-31a8-415c-b705-9d2cbb905957" />
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/fce4ed0b-31a8-415c-b705-9d2cbb905957" />
 
 
 This is an early design concept and may change as I continue developing the application.
