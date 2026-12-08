@@ -53,7 +53,7 @@ This is an early design concept and may change as I continue developing the appl
 
 I plan to explore Android Studio for application development, GitHub for version control and documentation, and cloud services for storing listings and user information.
 
-## Development Update – December 8, 2026
+## Development Update 
 
 ### From Concept to Prototype
 
