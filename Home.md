@@ -73,6 +73,23 @@ One of my biggest considerations throughout development has been usability. I wa
 
 The updated design focuses on recognizable icons, readable text, consistent navigation and a Jamaican-inspired color scheme. I want YaadLynk to be simple to use without looking overly simplistic.
 
+Since creating my initial wireframe, I have made several changes to the design and layout of YaadLynk. Although the appearance has changed, the original purpose of the application remains the same.
+
+I wanted my app to have a more modern appearance while maintaining a simple layout. I incorporated familiar icons, a navigation bar, dark mode, and colors that reflect Jamaica.
+
+The updated wireframe illustrates the following areas:
+
+- Home and marketplace categories
+- Advertisement listings
+- Creating and posting advertisements
+- Marketplace search and parish filtering
+- In-app messaging
+- User profiles and settings
+
+My goal throughout the development process has been to make the application visually appealing without making it unnecessarily complicated. The current beta focuses primarily on buying, selling, and communication.
+
+The updated wireframe is a simplified illustration of the current prototype rather than an exact screenshot. Messaging and verification features are currently for demonstration purposes.
+
 ### Core Application Features
 
 The primary features of YaadLynk are:
