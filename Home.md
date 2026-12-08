@@ -115,6 +115,11 @@ For the academic version, I would like to focus primarily on buying, selling and
 
 Interactive prototype development and final submission preparation.
 
+Wireframe 
+
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/1e292d33-fffb-4d06-bfc8-cda1b1d7280e" />
+
+
 ### Future Improvements
 
 Future versions may include secure user verification, cloud-based messaging, improved vendor profiles, offline advertisement creation and additional location-based services.
